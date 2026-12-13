@@ -1,0 +1,6 @@
+{
+  "name": "FolioRead",
+  "description": "An interactive reading comprehension test studio with curated and custom passages, multiple-choice questions, instant feedback, and live passage evidence highlighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
